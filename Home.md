@@ -4,7 +4,7 @@
 
 
 Solution
-Block Number:1
+`Block Number:1
 The generated Nonce:45032
 The plain text data you entered:
 {
@@ -67,4 +67,4 @@ id : BBC3345
 
 }
 The previous hash value:0000f8d6e115ef1f27f7d367798ca8290c38a19f0fb8e0a207690ec76f573f8e
-The hash value that is valid:0000bdf4882f09f25fc72e8d0c8a3a26a23e6092542a4b3f357ee576374a100a
+The hash value that is valid:0000bdf4882f09f25fc72e8d0c8a3a26a23e6092542a4b3f357ee576374a100a`
