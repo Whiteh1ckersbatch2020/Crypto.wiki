@@ -2,11 +2,10 @@
 ![Block](https://github.com/Whiteh1ckersbatch2020/Crypto/assets/67221518/b237689b-ce35-4960-8079-1c56470f5961)
 ![Hashtab](https://github.com/Whiteh1ckersbatch2020/Crypto/assets/67221518/5de9b328-b2bb-4ff3-b82b-3bd83e39a13f)
 
-
-Solution
 `Block Number:1
 The generated Nonce:45032
 The plain text data you entered:
+
 {
 
 fullname: John Doe
@@ -20,6 +19,7 @@ The hash value that is valid:000000a3dd9f62eb660f225fcbfc8d2887f715e82c3ffa74bcf
 Block Number:2
 The generated Nonce:70249
 The plain text data you entered:
+
 {
 
 fullname: Tim Button
@@ -33,6 +33,7 @@ The hash value that is valid:00000842aa6808d5876f136f60796df315c6e98bdd22a6f4bf2
 Block Number:3
 The generated Nonce:32491
 The plain text data you entered:
+
 {
 
 fullname: Paul James
@@ -46,6 +47,7 @@ The hash value that is valid:0000de0b65969944b32102f9609ae8791403a8086e1d700d750
 Block Number:4
 The generated Nonce:103692
 The plain text data you entered:
+
 {
 
 fullname: Lukas Fredo
@@ -59,6 +61,7 @@ The hash value that is valid:0000f8d6e115ef1f27f7d367798ca8290c38a19f0fb8e0a2076
 Block Number:5
 The generated Nonce:9285
 The plain text data you entered:
+
 {
 
 fullname: Lisa Persico
