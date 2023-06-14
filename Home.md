@@ -1,3 +1,8 @@
+
+![Block](https://github.com/Whiteh1ckersbatch2020/Crypto/assets/67221518/b237689b-ce35-4960-8079-1c56470f5961)
+![Hashtab](https://github.com/Whiteh1ckersbatch2020/Crypto/assets/67221518/5de9b328-b2bb-4ff3-b82b-3bd83e39a13f)
+
+
 Solution
 Block Number:1
 The generated Nonce:45032
